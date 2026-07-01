@@ -1,0 +1,53 @@
+/* AI Formatter — styles */
+
+.step-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--bs-primary);
+    color: #fff;
+    font-weight: 600;
+    font-size: .85rem;
+}
+
+#resultsTable td.editable {
+    min-width: 120px;
+    max-width: 320px;
+    overflow-wrap: anywhere;
+    cursor: text;
+}
+#resultsTable td.editable:focus {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: -2px;
+    background: #fffdf5;
+}
+#resultsTable th, #resultsTable td {
+    font-size: .85rem;
+}
+
+.pdf-thumb {
+    height: 52px;
+    width: auto;
+    max-width: 60px;
+    object-fit: cover;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+.pdf-thumb:hover {
+    transform: scale(1.06);
+    box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+.preview-cell { cursor: pointer; }
+
+.status-cell .spinner-border-sm {
+    width: .8rem;
+    height: .8rem;
+    border-width: .15em;
+}
+
+#aiStatus { font-weight: 500; }

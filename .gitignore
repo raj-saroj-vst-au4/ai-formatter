@@ -1,0 +1,9 @@
+/.env
+/vendor/
+/storage/
+/tmp/*
+!/tmp/.gitkeep
+/.bak_*/
+/example
+/assets/vendor
+.claude 

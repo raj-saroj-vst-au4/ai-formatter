@@ -1,0 +1,25 @@
+# AI Formatter — Apache config (mod_php)
+
+# Allow large PDF uploads (bulk) and longer AI processing time.
+<IfModule php_module>
+    php_value upload_max_filesize 500M
+    php_value post_max_size       520M
+    php_value max_execution_time  600
+    php_value max_input_time      600
+    php_value memory_limit        512M
+</IfModule>
+
+# Default document.
+DirectoryIndex index.php
+
+# Protect internals from direct web access.
+<FilesMatch "\.(env|md|json|lock)$">
+    Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^/aiformatter/(vendor|src|storage)/.*$
+
+# Never serve the SQLite database.
+<FilesMatch "\.(sqlite|sqlite-wal|sqlite-shm|db)$">
+    Require all denied
+</FilesMatch>
